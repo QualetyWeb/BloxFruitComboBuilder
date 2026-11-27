@@ -1,0 +1,66 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: "pip"
+
+      - name: Install build dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements-build.txt
+
+      - name: Check tag matches version.py
+        shell: pwsh
+        run: |
+          $version = "$env:GITHUB_REF_NAME".TrimStart("v")
+          $appVersion = python -c "from bloxcombo.version import __version__; print(__version__)"
+          if ($version -ne $appVersion) {
+              throw "Tag $version does not match bloxcombo/version.py ($appVersion). Bump the version before tagging."
+          }
+
+      - name: Run smoke test
+        run: python tools\smoke_test.py
+
+      - name: Build app payloads
+        run: powershell -ExecutionPolicy Bypass -File .\build_exe.ps1
+
+      - name: Build launcher
+        shell: pwsh
+        run: |
+          powershell -ExecutionPolicy Bypass -File .\build_launcher.ps1 -Repo $env:GITHUB_REPOSITORY
+
+      - name: Write latest.json
+        shell: pwsh
+        run: |
+          $version = "$env:GITHUB_REF_NAME".TrimStart("v")
+          $url = "https://github.com/$env:GITHUB_REPOSITORY/releases/download/$env:GITHUB_REF_NAME/BloxFruitsComboCreator-win64.zip"
+          python tools\make_manifest.py --version $version --zip dist\BloxFruitsComboCreator-win64.zip --url $url --out dist\latest.json --notes "Blox Fruits Combo Creator $version"
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          fail_on_unmatched_files: true
+          files: |
+            dist/BloxFruitsComboCreator.exe
+            dist/BloxFruitsComboCreator-win64.zip
+            dist/BloxFruitsComboLauncher-win64.zip
+            dist/latest.json

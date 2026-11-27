@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.vs/
+build/
+dist/
+launcher/bin/
+launcher/obj/
+*.user
