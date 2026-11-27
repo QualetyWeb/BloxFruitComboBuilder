@@ -43,8 +43,8 @@ git commit -m "Blox Fruits Combo Creator 1.0.0"
 git branch -M main
 git remote add origin https://github.com/OWNER/REPO.git
 git push -u origin main
-git tag v1.0.0
-git push origin v1.0.0
+git tag v1.0.1
+git push origin v1.0.1
 ```
 
 Pushing the tag runs [.github/workflows/release.yml](.github/workflows/release.yml), which:
@@ -61,13 +61,13 @@ The app payload is published as `BloxFruitsComboCreator-win64.zip`. The single-f
 
 ### Version bumps
 
-1. Edit `bloxcombo/version.py` (for example to `1.0.1`).
+1. Edit `bloxcombo/version.py` (for example to `1.0.2`).
 2. Commit the change.
 3. Tag and push:
 
    ```powershell
-   git tag v1.0.1
-   git push origin v1.0.1
+   git tag v1.0.2
+   git push origin v1.0.2
    ```
 
 Existing launchers pick up the new `latest.json` on their next check.

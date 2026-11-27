@@ -69,6 +69,7 @@ foreach ($reference in $references) {
     $arguments += "/reference:" + (Join-Path $framework $reference)
 }
 $arguments += "launcher\BloxFruitsComboLauncher.cs"
+$arguments += "launcher\Theme.cs"
 
 Write-Host "Compiling launcher..."
 & $csc @arguments

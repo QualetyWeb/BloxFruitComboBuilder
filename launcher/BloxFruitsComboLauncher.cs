@@ -2,12 +2,14 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
+using System.Drawing.Drawing2D;
 using System.Globalization;
 using System.IO;
 using System.IO.Compression;
 using System.Linq;
 using System.Net;
 using System.Reflection;
+using System.Runtime.InteropServices;
 using System.Security.Cryptography;
 using System.Text;
 using System.Threading;
@@ -19,14 +21,14 @@ using System.Windows.Forms;
 [assembly: AssemblyDescription("Downloads and starts the latest Blox Fruits Combo Creator build.")]
 [assembly: AssemblyProduct("Blox Fruits Combo Creator")]
 [assembly: AssemblyCompany("Blox Fruits Combo Creator")]
-[assembly: AssemblyVersion("1.0.0.0")]
-[assembly: AssemblyFileVersion("1.0.0.0")]
+[assembly: AssemblyVersion("1.0.1.0")]
+[assembly: AssemblyFileVersion("1.0.1.0")]
 
 namespace BloxFruitsComboLauncher
 {
     internal static class Program
     {
-        internal const string LauncherVersion = "1.0.0";
+        internal const string LauncherVersion = "1.0.1";
         internal const string UserAgent = "BloxFruitsComboLauncher/1.0 (desktop launcher)";
 
         [STAThread]
@@ -61,7 +63,13 @@ namespace BloxFruitsComboLauncher
                     return;
                 }
 
-                Application.Run(new LauncherForm(config, paths, state, cached, forceCheck));
+                Application.Run(new LauncherForm(
+                    config,
+                    paths,
+                    state,
+                    cached,
+                    forceCheck,
+                    args.Any(a => string.Equals(a, "--preview", StringComparison.OrdinalIgnoreCase))));
             }
             catch (Exception error)
             {
@@ -468,15 +476,24 @@ namespace BloxFruitsComboLauncher
         private readonly LauncherState state;
         private readonly string cachedVersion;
         private readonly bool forceCheck;
+        private readonly bool preview;
 
-        private readonly Label titleLabel;
         private readonly Label statusLabel;
         private readonly Label detailLabel;
-        private readonly ProgressBar progressBar;
-        private readonly Button cancelButton;
-        private readonly Button retryButton;
-        private readonly Button openButton;
-        private readonly Button cachedButton;
+        private readonly Label percentLabel;
+        private readonly AccentProgressBar progressBar;
+        private readonly RoundedButton cancelButton;
+        private readonly RoundedButton retryButton;
+        private readonly RoundedButton openButton;
+        private readonly RoundedButton cachedButton;
+        private readonly WindowGlyphButton closeButton;
+        private readonly WindowGlyphButton minimizeButton;
+
+        [DllImport("user32.dll")]
+        private static extern bool ReleaseCapture();
+
+        [DllImport("user32.dll")]
+        private static extern IntPtr SendMessage(IntPtr hWnd, int msg, IntPtr wParam, IntPtr lParam);
 
         private WebClient downloadClient;
         private string temporaryZip;
@@ -489,23 +506,34 @@ namespace BloxFruitsComboLauncher
             LauncherPaths paths,
             LauncherState state,
             string cachedVersion,
-            bool forceCheck)
+            bool forceCheck,
+            bool preview)
         {
             this.config = config;
             this.paths = paths;
             this.state = state;
             this.cachedVersion = cachedVersion;
             this.forceCheck = forceCheck;
+            this.preview = preview;
 
             Text = "Blox Fruits Combo Creator";
-            ClientSize = new Size(540, 255);
-            FormBorderStyle = FormBorderStyle.FixedDialog;
+            ClientSize = new Size(560, 292);
+            FormBorderStyle = FormBorderStyle.None;
             MaximizeBox = false;
             MinimizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
-            BackColor = Color.FromArgb(21, 23, 28);
-            ForeColor = Color.FromArgb(241, 242, 244);
+            BackColor = Theme.Background;
+            ForeColor = Theme.Text;
             Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point);
+            AutoScaleMode = AutoScaleMode.Dpi;
+            AutoScaleDimensions = new SizeF(96F, 96F);
+            KeyPreview = true;
+            DoubleBuffered = true;
+            SetStyle(
+                ControlStyles.OptimizedDoubleBuffer |
+                ControlStyles.AllPaintingInWmPaint |
+                ControlStyles.UserPaint,
+                true);
             try
             {
                 Icon = System.Drawing.Icon.ExtractAssociatedIcon(Application.ExecutablePath);
@@ -514,74 +542,247 @@ namespace BloxFruitsComboLauncher
             {
             }
 
-            titleLabel = new Label();
-            titleLabel.Text = "BLOX FRUITS COMBO CREATOR";
-            titleLabel.Font = new Font("Segoe UI", 13F, FontStyle.Bold, GraphicsUnit.Point);
-            titleLabel.ForeColor = Color.FromArgb(238, 240, 244);
-            titleLabel.SetBounds(24, 22, 480, 28);
+            TitleStrip titleStrip = new TitleStrip();
+            titleStrip.SetBounds(1, 1, ClientSize.Width - 2, 44);
+            titleStrip.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            Controls.Add(titleStrip);
 
-            Label subtitleLabel = new Label();
-            subtitleLabel.Text = "Launcher";
-            subtitleLabel.ForeColor = Color.FromArgb(140, 145, 156);
-            subtitleLabel.SetBounds(24, 50, 480, 18);
+            BrandMark brand = new BrandMark();
+            brand.SetBounds(14, 11, 22, 22);
+            titleStrip.Controls.Add(brand);
+
+            Label appName = new Label();
+            appName.Text = "Blox Fruits Combo Creator";
+            appName.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point);
+            appName.ForeColor = Theme.TextSoft;
+            appName.BackColor = Color.Transparent;
+            appName.SetBounds(44, 7, 260, 18);
+            titleStrip.Controls.Add(appName);
+
+            Label appSub = new Label();
+            appSub.Text = "AUTO-UPDATE LAUNCHER";
+            appSub.Font = new Font("Segoe UI", 6.5F, FontStyle.Bold, GraphicsUnit.Point);
+            appSub.ForeColor = Color.FromArgb(127, 132, 144);
+            appSub.BackColor = Color.Transparent;
+            appSub.SetBounds(44, 24, 260, 12);
+            titleStrip.Controls.Add(appSub);
+
+            closeButton = new WindowGlyphButton(true);
+            closeButton.SetBounds(ClientSize.Width - 44, 1, 42, 44);
+            closeButton.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            closeButton.Click += delegate { Close(); };
+            Controls.Add(closeButton);
+
+            minimizeButton = new WindowGlyphButton(false);
+            minimizeButton.SetBounds(ClientSize.Width - 86, 1, 42, 44);
+            minimizeButton.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            minimizeButton.Click += delegate { WindowState = FormWindowState.Minimized; };
+            Controls.Add(minimizeButton);
+
+            AttachDrag(titleStrip);
+            AttachDrag(brand);
+            AttachDrag(appName);
+            AttachDrag(appSub);
+
+            RoundedPanel card = new RoundedPanel();
+            card.SetBounds(18, 58, 524, 132);
+            Controls.Add(card);
 
             statusLabel = new Label();
             statusLabel.Text = "Preparing...";
-            statusLabel.Font = new Font("Segoe UI", 10F, FontStyle.Bold, GraphicsUnit.Point);
-            statusLabel.ForeColor = Color.FromArgb(241, 242, 244);
-            statusLabel.SetBounds(24, 86, 490, 24);
+            statusLabel.Font = new Font("Segoe UI", 11.5F, FontStyle.Bold, GraphicsUnit.Point);
+            statusLabel.ForeColor = Theme.Text;
+            statusLabel.BackColor = Color.Transparent;
+            statusLabel.SetBounds(16, 13, 410, 24);
+            card.Controls.Add(statusLabel);
 
-            progressBar = new ProgressBar();
-            progressBar.SetBounds(24, 118, 492, 15);
-            progressBar.Style = ProgressBarStyle.Marquee;
-            progressBar.MarqueeAnimationSpeed = 28;
+            percentLabel = new Label();
+            percentLabel.Text = "";
+            percentLabel.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point);
+            percentLabel.ForeColor = Theme.Accent;
+            percentLabel.BackColor = Color.Transparent;
+            percentLabel.TextAlign = ContentAlignment.MiddleRight;
+            percentLabel.SetBounds(430, 15, 78, 20);
+            card.Controls.Add(percentLabel);
 
             detailLabel = new Label();
             detailLabel.Text = "";
-            detailLabel.ForeColor = Color.FromArgb(154, 159, 170);
-            detailLabel.SetBounds(24, 142, 492, 42);
+            detailLabel.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point);
+            detailLabel.ForeColor = Theme.Muted;
+            detailLabel.BackColor = Color.Transparent;
+            detailLabel.SetBounds(16, 40, 492, 48);
+            card.Controls.Add(detailLabel);
 
-            cancelButton = MakeButton("Cancel", 420, 207, 96);
+            progressBar = new AccentProgressBar();
+            progressBar.SetBounds(16, 98, 492, 12);
+            card.Controls.Add(progressBar);
+
+            cancelButton = MakeButton("Cancel", 442, 206, 90);
             cancelButton.Click += delegate { OnCancelClicked(); };
 
-            retryButton = MakeButton("Retry", 318, 207, 96);
+            retryButton = MakeButton("Retry", 338, 206, 96);
+            retryButton.Primary = true;
             retryButton.Visible = false;
             retryButton.Click += delegate { BeginCheck(); };
 
-            openButton = MakeButton("Open downloads", 184, 207, 128);
+            openButton = MakeButton("Open downloads", 192, 206, 138);
             openButton.Visible = false;
             openButton.Click += delegate { OpenReleasesPage(); };
 
-            cachedButton = MakeButton("Start saved version", 24, 207, 150);
+            cachedButton = MakeButton("Start saved version", 28, 206, 156);
             cachedButton.Visible = false;
             cachedButton.Click += delegate { LaunchCachedAndClose(); };
 
-            Controls.Add(titleLabel);
-            Controls.Add(subtitleLabel);
-            Controls.Add(statusLabel);
-            Controls.Add(progressBar);
-            Controls.Add(detailLabel);
             Controls.Add(cancelButton);
             Controls.Add(retryButton);
             Controls.Add(openButton);
             Controls.Add(cachedButton);
 
-            Shown += delegate { BeginCheck(); };
+            Label footer = new Label();
+            footer.Text = "SECURE AUTO-UPDATE  /  SHA-256 VERIFIED";
+            footer.Font = new Font("Segoe UI", 7F, FontStyle.Bold, GraphicsUnit.Point);
+            footer.ForeColor = Theme.Subtle;
+            footer.BackColor = Color.Transparent;
+            footer.SetBounds(28, 262, 360, 16);
+            Controls.Add(footer);
+
+            Label versionLabel = new Label();
+            versionLabel.Text = "v" + Program.LauncherVersion;
+            versionLabel.Font = new Font("Segoe UI", 7.5F, FontStyle.Bold, GraphicsUnit.Point);
+            versionLabel.ForeColor = Theme.Subtle;
+            versionLabel.BackColor = Color.Transparent;
+            versionLabel.TextAlign = ContentAlignment.MiddleRight;
+            versionLabel.SetBounds(432, 262, 100, 16);
+            Controls.Add(versionLabel);
+
+            if (preview)
+            {
+                bool previewError = string.Equals(
+                    Environment.GetEnvironmentVariable("BLOX_LAUNCHER_PREVIEW"),
+                    "error",
+                    StringComparison.OrdinalIgnoreCase);
+                if (previewError)
+                {
+                    statusLabel.Text = "Update failed";
+                    statusLabel.ForeColor = Theme.Red;
+                    detailLabel.Text = "Could not download the update manifest.\nThe operation has timed out.";
+                    progressBar.Visible = false;
+                    percentLabel.Text = "";
+                    retryButton.Visible = true;
+                    openButton.Visible = true;
+                    cachedButton.Visible = true;
+                    cancelButton.Visible = true;
+                    cancelButton.Text = "Close";
+                }
+                else
+                {
+                    statusLabel.Text = "Downloading version 1.0.1...";
+                    detailLabel.Text = "31.4 MB of 51.7 MB";
+                    percentLabel.Text = "61%";
+                    progressBar.IsIndeterminate = false;
+                    progressBar.Value = 61;
+                    cancelButton.Visible = true;
+                    cancelButton.Text = "Cancel";
+                }
+            }
+            else
+            {
+                Shown += delegate { BeginCheck(); };
+            }
+            closeButton.BringToFront();
+            minimizeButton.BringToFront();
             FormClosing += OnFormClosing;
         }
 
-        private Button MakeButton(string text, int x, int y, int width)
+        private RoundedButton MakeButton(string text, int x, int y, int width)
         {
-            Button button = new Button();
+            RoundedButton button = new RoundedButton();
             button.Text = text;
-            button.SetBounds(x, y, width, 30);
-            button.FlatStyle = FlatStyle.Flat;
-            button.BackColor = Color.FromArgb(30, 33, 40);
-            button.ForeColor = Color.FromArgb(225, 228, 234);
-            button.FlatAppearance.BorderColor = Color.FromArgb(60, 64, 74);
-            button.FlatAppearance.MouseOverBackColor = Color.FromArgb(41, 45, 54);
-            button.Cursor = Cursors.Hand;
+            button.SetBounds(x, y, width, 36);
+            button.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point);
             return button;
+        }
+
+        private void AttachDrag(Control control)
+        {
+            control.MouseDown += delegate(object sender, MouseEventArgs eventArgs)
+            {
+                if (eventArgs.Button == MouseButtons.Left)
+                {
+                    DragWindow();
+                }
+            };
+        }
+
+        private void DragWindow()
+        {
+            ReleaseCapture();
+            SendMessage(Handle, 0xA1, (IntPtr)0x2, IntPtr.Zero);
+        }
+
+        protected override void OnPaint(PaintEventArgs e)
+        {
+            base.OnPaint(e);
+            e.Graphics.SmoothingMode = SmoothingMode.AntiAlias;
+            using (GraphicsPath path = Theme.RoundedRect(
+                new RectangleF(1f, 1f, Width - 2f, Height - 2f),
+                14f))
+            using (Pen pen = new Pen(Theme.Border, 1f))
+            {
+                e.Graphics.DrawPath(pen, path);
+            }
+        }
+
+        protected override void OnResize(EventArgs e)
+        {
+            base.OnResize(e);
+            UpdateWindowRegion();
+        }
+
+        protected override void OnLoad(EventArgs e)
+        {
+            base.OnLoad(e);
+            UpdateWindowRegion();
+        }
+
+        private void UpdateWindowRegion()
+        {
+            if (Width <= 0 || Height <= 0)
+            {
+                return;
+            }
+            using (GraphicsPath path = Theme.RoundedRect(
+                new RectangleF(0f, 0f, Width, Height),
+                14f))
+            {
+                Region old = Region;
+                Region = new Region(path);
+                if (old != null)
+                {
+                    old.Dispose();
+                }
+            }
+        }
+
+        protected override CreateParams CreateParams
+        {
+            get
+            {
+                CreateParams parameters = base.CreateParams;
+                parameters.ClassStyle |= 0x00020000;
+                return parameters;
+            }
+        }
+
+        protected override void OnKeyDown(KeyEventArgs e)
+        {
+            if (e.KeyCode == Keys.Escape)
+            {
+                e.Handled = true;
+                Close();
+                return;
+            }
+            base.OnKeyDown(e);
         }
 
         private void BeginCheck()
@@ -596,12 +797,14 @@ namespace BloxFruitsComboLauncher
             cancelButton.Visible = true;
             cancelButton.Text = "Cancel";
             progressBar.Visible = true;
-            progressBar.Style = ProgressBarStyle.Marquee;
-            progressBar.MarqueeAnimationSpeed = 28;
+            progressBar.IsIndeterminate = true;
+            progressBar.Value = 0;
+            statusLabel.ForeColor = Theme.Text;
             statusLabel.Text = cachedVersion == null
                 ? "Downloading the latest version..."
                 : "Checking for updates...";
             detailLabel.Text = "";
+            percentLabel.Text = "";
             Log.Write(paths.LogFile, "INFO", "Checking manifest: " + config.manifest_url);
 
             Task.Factory
@@ -692,11 +895,13 @@ namespace BloxFruitsComboLauncher
 
         private void StartDownload(Manifest remote)
         {
+            statusLabel.ForeColor = Theme.Text;
             statusLabel.Text = "Downloading version " + remote.version + "...";
             detailLabel.Text = "Preparing download...";
             progressBar.Visible = true;
-            progressBar.Style = ProgressBarStyle.Blocks;
+            progressBar.IsIndeterminate = false;
             progressBar.Value = 0;
+            percentLabel.Text = "0%";
             cancelButton.Text = "Cancel";
             cancelButton.Visible = true;
 
@@ -727,8 +932,9 @@ namespace BloxFruitsComboLauncher
             }
             if (eventArgs.TotalBytesToReceive > 0)
             {
-                progressBar.Style = ProgressBarStyle.Blocks;
+                progressBar.IsIndeterminate = false;
                 progressBar.Value = Math.Max(0, Math.Min(100, eventArgs.ProgressPercentage));
+                percentLabel.Text = eventArgs.ProgressPercentage.ToString(CultureInfo.InvariantCulture) + "%";
                 detailLabel.Text = string.Format(
                     CultureInfo.InvariantCulture,
                     "{0:0.0} MB of {1:0.0} MB",
@@ -737,6 +943,7 @@ namespace BloxFruitsComboLauncher
             }
             else
             {
+                percentLabel.Text = "";
                 detailLabel.Text = string.Format(
                     CultureInfo.InvariantCulture,
                     "{0:0.0} MB downloaded",
@@ -773,9 +980,11 @@ namespace BloxFruitsComboLauncher
                 return;
             }
 
+            statusLabel.ForeColor = Theme.Text;
             statusLabel.Text = "Verifying download...";
             detailLabel.Text = "Checking SHA-256...";
-            progressBar.Style = ProgressBarStyle.Marquee;
+            progressBar.IsIndeterminate = true;
+            percentLabel.Text = "";
 
             string expected = manifest.sha256.Trim().ToLowerInvariant();
             string zipPath = temporaryZip;
@@ -839,9 +1048,11 @@ namespace BloxFruitsComboLauncher
 
         private void ExtractAndInstall()
         {
+            statusLabel.ForeColor = Theme.Text;
             statusLabel.Text = "Installing version " + manifest.version + "...";
             detailLabel.Text = "Extracting files...";
-            progressBar.Style = ProgressBarStyle.Marquee;
+            progressBar.IsIndeterminate = true;
+            percentLabel.Text = "";
             retryButton.Visible = false;
             openButton.Visible = false;
             cachedButton.Visible = false;
@@ -1009,7 +1220,9 @@ namespace BloxFruitsComboLauncher
         private void ShowError(string message, bool canRetry)
         {
             progressBar.Visible = false;
+            percentLabel.Text = "";
             statusLabel.Text = "Update failed";
+            statusLabel.ForeColor = Theme.Red;
             detailLabel.Text = message;
             retryButton.Visible = canRetry;
             openButton.Visible = !string.IsNullOrWhiteSpace(config.releases_page);
