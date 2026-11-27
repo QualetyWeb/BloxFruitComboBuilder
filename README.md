@@ -6,7 +6,9 @@ A dark themed Python desktop app for assembling a Blox Fruits PvP loadout and fi
 
 Download `BloxFruitsComboLauncher-win64.zip` from the repository's **Releases** page, extract it anywhere, and run `BloxFruitsComboLauncher.exe`.
 
-The launcher is a small native Windows program (about 60 KB). It:
+![Launcher download state](docs/launcher-preview.png)
+
+The launcher is a small native Windows program (about 70 KB). It:
 
 1. Reads `latest.json` from GitHub Releases.
 2. Compares the published version with the cached version.
