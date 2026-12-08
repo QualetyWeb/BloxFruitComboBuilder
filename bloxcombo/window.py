@@ -19,6 +19,7 @@ from .catalog import CATEGORIES, CatalogClient, CatalogItem
 from .combo_engine import ComboMove, ComboSuggestion, build_combo_results
 from .combo_library import WikiComboLibrary
 from .paths import data_folder_is_fallback, user_data_dir
+from .version import __version__
 
 
 COLORS = {
@@ -824,8 +825,17 @@ class MainWindow(QMainWindow):
         name = QLabel("Blox Fruits Combo Creator")
         name.setStyleSheet("color:#d9dbe0; font-size:10px; font-weight:650; background:transparent;")
         name.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
+        self.version_label = QLabel(f"v{__version__}")
+        self.version_label.setObjectName("versionLabel")
+        self.version_label.setStyleSheet(
+            "color:#9aa0ab; background:#20232a; border:1px solid #2d3037; border-radius:7px;"
+            " padding:1px 7px; font-size:10px; font-weight:650;"
+        )
+        self.version_label.setAttribute(Qt.WidgetAttribute.WA_TransparentForMouseEvents)
+        self.version_label.setFixedHeight(20)
         layout.addWidget(mark)
         layout.addWidget(name)
+        layout.addWidget(self.version_label, 0, Qt.AlignmentFlag.AlignVCenter)
         layout.addStretch()
         self.minimize_button = self._window_button("−", "Minimize")
         self.maximize_button = self._window_button("□", "Maximize")
