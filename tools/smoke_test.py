@@ -25,11 +25,30 @@ def main() -> int:
     from bloxcombo.catalog import CatalogClient
     from bloxcombo.combo_engine import build_combo_results
     from bloxcombo.combo_library import WikiComboLibrary
-    from bloxcombo.paths import ensure_user_data, user_data_dir
+    from bloxcombo.paths import ensure_user_data, move_data_path, user_data_dir
 
     assert ensure_user_data() == data_dir.resolve()
-    for name in ("move_characteristics.json", "wiki_combos.json"):
-        assert (data_dir / name).is_file(), f"missing seed file {name}"
+    assert (data_dir / "wiki_combos.json").is_file(), "missing seed file wiki_combos.json"
+
+    # The engine reads the shipped data/move_characteristics.json and never
+    # copies it into the data folder, from source or from the built app.
+    shipped_move_data = ROOT / "data" / "move_characteristics.json"
+    stale_copy = data_dir / "move_characteristics.json"
+    assert move_data_path() == shipped_move_data, move_data_path()
+    assert not stale_copy.exists(), "a second move file was seeded"
+
+    sys.frozen = True
+    try:
+        ensure_user_data()
+        assert not stale_copy.exists(), "the built app seeded a second move file"
+        assert move_data_path() == shipped_move_data, move_data_path()
+    finally:
+        del sys.frozen
+
+    # A copy left behind by an older install must not shadow the shipped file.
+    stale_copy.write_text("{}", encoding="utf-8")
+    assert move_data_path() == shipped_move_data, "a leftover copy shadowed the shipped move file"
+    stale_copy.unlink()
 
     client = CatalogClient()
     items = client.load_local_catalog()

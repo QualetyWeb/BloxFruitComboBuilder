@@ -18,7 +18,10 @@ from pathlib import Path
 
 APP_FOLDER_NAME = "BloxFruitsComboBuilder"
 DATA_DIR_ENV = "BLOXFRUITS_COMBO_DATA_DIR"
-SEED_DATA_FILES = ("move_characteristics.json", "wiki_combos.json")
+MOVE_DATA_FILE = "move_characteristics.json"
+# Only the wiki combo cache is seeded: the app refreshes it in place. The move
+# file is never copied out; see move_data_path().
+SEED_DATA_FILES = ("wiki_combos.json",)
 
 
 def is_frozen() -> bool:
@@ -116,12 +119,18 @@ def combo_cache_path() -> Path:
 
 
 def move_data_path() -> Path:
-    """Prefer the writable copy in the data folder, then the bundled seed."""
-    user_copy = user_data_dir() / "move_characteristics.json"
-    if user_copy.is_file():
-        return user_copy
-    bundled = bundled_data_dir() / "move_characteristics.json"
-    return bundled if bundled.is_file() else user_copy
+    """Move data file the engine reads: the one shipped with the app.
+
+    There is exactly one move file, ``data/move_characteristics.json``, read
+    from the source checkout or from inside the built app. Earlier builds
+    seeded a copy into the data folder and preferred it, which froze installed
+    users on the move data of their first install and let the two copies drift
+    apart. A leftover copy there is ignored unless the bundled file is missing.
+    """
+    bundled = bundled_data_dir() / MOVE_DATA_FILE
+    if bundled.is_file():
+        return bundled
+    return user_data_dir() / MOVE_DATA_FILE
 
 
 def _legacy_cache_dirs() -> list[Path]:

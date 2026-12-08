@@ -18,7 +18,7 @@ The launcher is a small native Windows program (about 70 KB). It:
 
 ```
 %LOCALAPPDATA%\
-├─ BloxFruitsComboBuilder\                 app data (icons, combos, move data)
+├─ BloxFruitsComboBuilder\                 app data (icons, combos)
 └─ BloxFruitsComboCreatorLauncher\
    ├─ launcher.log
    ├─ state.json
@@ -137,8 +137,7 @@ With the launcher, app data always lives in:
 %LOCALAPPDATA%\BloxFruitsComboBuilder\
 ├─ catalog.json
 ├─ icons\
-├─ wiki_combos.json
-└─ move_characteristics.json
+└─ wiki_combos.json
 ```
 
 The launcher passes `BLOXFRUITS_COMBO_DATA_DIR` to the app, so this folder survives updates. When running a payload directly, the app falls back to a `BloxFruitsComboBuilder` folder next to that exe; if the exe folder is read-only, it falls back to LocalAppData.
@@ -183,7 +182,7 @@ The **Data Folder** button in the header opens the folder currently in use.
 
 At startup the app loads its local icon backup, then refreshes thumbnails for the obtainable item roster from the [Blox Fruits Wiki](https://blox-fruits.fandom.com/wiki/Blox_Fruits). Downloaded icons are stored in the data folder's `icons` directory.
 
-`data/move_characteristics.json` ships with the app and is seeded into the data folder. `null` means a characteristic has not been researched yet; it does not mean `false`. Regenerate the bundled file with:
+`data/move_characteristics.json` ships inside the app and is read from there, both from source and in the built app. It is never copied into the data folder, so it is the only move file to edit and every release delivers its current contents. A `move_characteristics.json` left in the data folder by an older install is ignored. `null` means a characteristic has not been researched yet; it does not mean `false`. Regenerate the bundled file with:
 
 ```powershell
 python .\bloxcombo\build_move_characteristics.py
