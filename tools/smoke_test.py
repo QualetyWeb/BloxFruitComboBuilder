@@ -16,6 +16,59 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 
+def check_knock_away_rule() -> None:
+    """After a move that throws the enemy away, the next move must grab.
+
+    Exceptions: a max-stun projectile may follow anywhere, and any projectile
+    may follow when it is the last move of the combo.
+    """
+    from bloxcombo.combo_engine import (
+        MAX_STUN_STRENGTH,
+        ComboMove,
+        _followup_allowed,
+        _is_grab,
+        _route_transitions_allowed,
+        build_combo_results,
+    )
+
+    def move(key: str, **traits) -> ComboMove:
+        return ComboMove("Fruit", "test", "Test", key, traits)
+
+    away = move("a", is_projecting_enemy_away=True)
+    grab = move("g", can_catch_enemy_when_projected=True)
+    dash = move("d", is_projecting_self={"bool": True, "is_phase_enemy": None})
+    projectile = move("p", is_projectile=True, stun_strength=1, is_ender=True)
+    max_stun_projectile = move("m", is_projectile=True, stun_strength=MAX_STUN_STRENGTH)
+
+    assert _followup_allowed(away, grab), "a grabbing move must be allowed after a knock-away"
+    assert not _followup_allowed(away, dash), "moving the player is not a grab"
+    assert not _followup_allowed(away, projectile), "a projectile cannot continue a combo after a knock-away"
+    assert _followup_allowed(away, projectile, following_is_last=True), "a projectile may end the combo"
+    assert _followup_allowed(away, max_stun_projectile), "a max-stun projectile may follow a knock-away"
+    assert _route_transitions_allowed([away, projectile])
+    assert not _route_transitions_allowed([away, projectile, grab])
+
+    # Regression: Godhuman C > Godhuman Z > Godhuman X was generated because
+    # Godhuman Z moves the player. No generated route may break the rule.
+    results = build_combo_results(
+        {"Fruit": "Dough", "Sword": "Cursed Dual Katana", "Gun": "", "Fighting Style": "Godhuman"}
+    )
+    assert results["generated"], "no generated routes for the knock-away regression loadout"
+    for suggestion in results["generated"]:
+        moves = suggestion.moves
+        for index in range(1, len(moves)):
+            previous, following = moves[index - 1], moves[index]
+            if previous.characteristics.get("is_projecting_enemy_away") is not True:
+                continue
+            traits = following.characteristics
+            projectile_exception = traits.get("is_projectile") is True and (
+                traits.get("stun_strength") == MAX_STUN_STRENGTH or index == len(moves) - 1
+            )
+            route = " > ".join(f"{m.item_name} {m.move_key.upper()}" for m in moves)
+            assert _is_grab(following) or projectile_exception, f"knock-away rule broken in: {route}"
+    print(f"knock-away rule: {len(results['generated'])} generated routes checked")
+
+
 def main() -> int:
     data_dir = ROOT / "build" / "smoke-data"
     shutil.rmtree(data_dir, ignore_errors=True)
@@ -79,6 +132,8 @@ def main() -> int:
         f"{len(results['similar'])} similar"
     )
     assert total > 0, "combo engine returned no results"
+
+    check_knock_away_rule()
 
     print("files:", ", ".join(sorted(p.name for p in data_dir.iterdir())))
     print("SMOKE TEST PASSED")

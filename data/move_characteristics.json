@@ -23,9 +23,9 @@
       "is_projectile": "is_projectile means the move shoots a projectile; self projection is recorded separately in is_projecting_self.",
       "movement_slots": "Every move marked as a movement move in BloxFruitsData1.txt is non-viable for combos regardless of incidental damage; user-provided exceptions such as Magnet F take precedence.",
       "creation_v": "Creation V is combo-viable only as an ender; it cannot start or extend a combo.",
-      "projectile_followups": "When the prior move projects the enemy away or closer, projectile follow-ups are allowed only when the projectile itself is an ender.",
-      "gun_followups": "When the prior move projects the enemy away or closer, a gun follow-up is allowed only if that prior move is marked as a catcher.",
-      "enemy_away_followups": "A move that projects the enemy away may only be followed by a catcher (can_catch_enemy_when_projected true) or a projectile ender, regardless of stun strength. Moves with an explicit followup_requirement (Godhuman C) and gun follow-ups use their own rules."
+      "projectile_followups": "After a knock-away, see enemy_away_followups. When the prior move pulls the enemy closer, a projectile follow-up is allowed only when the projectile itself is an ender.",
+      "gun_followups": "After a knock-away, guns follow the same rule as every other item (enemy_away_followups). When the prior move pulls the enemy closer, a gun follow-up is allowed only if that prior move is marked as a grabbing move.",
+      "enemy_away_followups": "After a move that projects the enemy away, the next move must be a grabbing move (can_catch_enemy_when_projected true), whatever item it belongs to. Moving the player forward is not enough. Two projectile exceptions: a projectile with maximum stun (stun_strength 3) may follow anywhere, and any projectile may follow when it is the last move of the combo."
     },
     "ken_break_source_url": "https://blox-fruits.fandom.com/wiki/Instinct/Break",
     "combo_role_source": "data/wiki_combos.json",
@@ -22064,7 +22064,6 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "followup_requirement": "self_projecting_or_catching",
             "notes": "User-confirmed: Godhuman C throws the enemy away. The next move must project the player forward or catch the displaced enemy (for example, Gravity Blade X); otherwise Godhuman C is only a finisher.",
             "wiki_reference": {
               "variant": "single moveset",

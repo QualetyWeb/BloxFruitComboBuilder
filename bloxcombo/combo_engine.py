@@ -29,6 +29,7 @@ STUN_STRENGTH_NAMES = {0: "No", 1: "Low", 2: "Medium", 3: "High"}
 # Boundary values belong to the higher strength band: 0.6s is Medium,
 # and 1.5s is High, matching the user's tier definitions.
 STUN_STRENGTH_SECONDS = {1: (0.2, 0.6), 2: (0.6, 1.5), 3: (1.5, 10.0)}
+MAX_STUN_STRENGTH = max(STUN_STRENGTH_NAMES)
 
 # Main-build policies applied by the route search. Sword/Gun builds require
 # both weapon moves and two melee (fighting-style) moves. Fruit builds require
@@ -321,7 +322,23 @@ def _projects_enemy(move: ComboMove) -> bool:
     )
 
 
-def _followup_allowed(previous: ComboMove, following: ComboMove) -> bool:
+def _is_grab(move: ComboMove) -> bool:
+    """A grabbing move can reach an enemy that the previous move threw away."""
+    return move.characteristics.get("can_catch_enemy_when_projected") is True
+
+
+def _followup_allowed(
+    previous: ComboMove,
+    following: ComboMove,
+    following_is_last: bool = False,
+) -> bool:
+    """Whether ``following`` may come directly after ``previous``.
+
+    After a move that projects the enemy away, the next move must be a
+    grabbing move. The only exceptions are projectiles: one with maximum stun
+    may follow anywhere, and any projectile may follow when it is the last
+    move of the combo (``following_is_last``).
+    """
     blocked = previous.characteristics.get("blocked_followups", [])
     following_identity = (
         CATEGORY_GROUP[following.category],
@@ -339,47 +356,31 @@ def _followup_allowed(previous: ComboMove, following: ComboMove) -> bool:
     ):
         return False
 
-    previous_projects_enemy = _projects_enemy(previous)
-    previous_projects_away = previous.characteristics.get("is_projecting_enemy_away") is True
-    if previous_projects_enemy and following.category == "Gun":
-        # A gun follow-up needs the prior move to have caught the displaced
-        # enemy back into range first.
-        previous_is_catcher = previous.characteristics.get("can_catch_enemy_when_projected") is True
-        if not previous_is_catcher:
-            return False
+    follower = following.characteristics
+    is_projectile = follower.get("is_projectile") is True
 
-    if (
-        previous_projects_enemy
-        and following.characteristics.get("is_projectile") is True
-        and following.characteristics.get("is_ender") is not True
-    ):
-        # Projectiles can finish a route after enemy displacement, but should
-        # not be used to continue it from the resulting distance.
+    if previous.characteristics.get("is_projecting_enemy_away") is True:
+        # The enemy has been thrown out of reach. Moving the player forward is
+        # not enough (Godhuman C > Godhuman Z does not connect): the next move
+        # has to grab, whatever item it belongs to.
+        if _is_grab(following):
+            return True
+        if is_projectile and (
+            follower.get("stun_strength") == MAX_STUN_STRENGTH or following_is_last
+        ):
+            return True
         return False
 
-    requirement = previous.characteristics.get("followup_requirement")
-    if (
-        previous_projects_away
-        and requirement is None
-        and following.category != "Gun"
-    ):
-        # Enemy displacement outranks stun strength: even a High stun cannot
-        # carry the combo into a move that does not work on a launched enemy.
-        # Only catcher moves (or a projectile that finishes the route) may
-        # follow. Moves with an explicit followup_requirement (e.g. Godhuman C)
-        # define their own rule below, and gun follow-ups use the gun rule above.
-        follower = following.characteristics
-        is_catcher = follower.get("can_catch_enemy_when_projected") is True
-        is_projectile_finisher = (
-            follower.get("is_projectile") is True and follower.get("is_ender") is True
-        )
-        if not (is_catcher or is_projectile_finisher):
+    if _projects_enemy(previous):
+        # The enemy was pulled closer rather than thrown away.
+        if following.category == "Gun" and not _is_grab(previous):
+            # A gun follow-up needs the prior move to have caught the
+            # displaced enemy back into range first.
             return False
-    if requirement == "self_projecting_or_catching":
-        projection = following.characteristics.get("is_projecting_self")
-        projects_self = isinstance(projection, dict) and projection.get("bool") is True
-        catches_enemy = following.characteristics.get("can_catch_enemy_when_projected") is True
-        return projects_self or catches_enemy
+        if is_projectile and follower.get("is_ender") is not True:
+            # Projectiles can finish a route after enemy displacement, but
+            # should not be used to continue it from the resulting distance.
+            return False
     return True
 
 
@@ -394,6 +395,8 @@ def _previous_stun_requirement_met(move: ComboMove, previous: ComboMove | None) 
 
 
 def _can_extend(state: _SearchState) -> bool:
+    if state.must_end:
+        return False
     last = state.moves[-1]
     if last.characteristics.get("is_extender") is False:
         return False
@@ -405,7 +408,7 @@ def _route_transitions_allowed(moves: list[ComboMove]) -> bool:
     for index in range(1, len(moves)):
         previous = moves[index - 1]
         following = moves[index]
-        if not _followup_allowed(previous, following):
+        if not _followup_allowed(previous, following, index == len(moves) - 1):
             return False
         earlier = moves[index - 2] if index > 1 else None
         if not _previous_stun_requirement_met(previous, earlier):
@@ -598,6 +601,9 @@ class _SearchState:
     used_moves: frozenset[tuple[str, str, str]]
     used_items: frozenset[tuple[str, str]]
     uncertain_steps: int = 0
+    # True when the last move is only legal as the final move of the combo
+    # (a projectile after a knock-away), so the route cannot be extended.
+    must_end: bool = False
 
 
 def _near_duplicate(left: _SearchState, right: _SearchState) -> bool:
@@ -746,8 +752,14 @@ def _generated_combos(
             for next_move in candidates_by_item:
                 if next_move.identity in state.used_moves:
                     continue
+                must_end = False
                 if not _followup_allowed(last, next_move):
-                    continue
+                    if not _followup_allowed(last, next_move, following_is_last=True):
+                        continue
+                    if next_move.characteristics.get("is_ender") is not True:
+                        # Only legal as the final move, but it cannot end a route.
+                        continue
+                    must_end = True
                 if main_mode == "Fruit Main" and CATEGORY_GROUP[next_move.category] == "fruits":
                     fruit_limit = MAIN_MODE_RULES[main_mode]["maximum_focus_moves"]
                     if _count_selected_moves(state.moves, selected, "fruits") >= fruit_limit:
@@ -769,6 +781,7 @@ def _generated_combos(
                     used_moves=state.used_moves | {next_move.identity},
                     used_items=state.used_items | {(CATEGORY_GROUP[next_move.category], next_move.item_key)},
                     uncertain_steps=uncertain,
+                    must_end=must_end,
                 ))
 
         if not following:
@@ -876,10 +889,12 @@ def _generated_combos(
             else:
                 details.append("stun strength is unknown")
             if previous.characteristics.get("is_projecting_enemy_away") is True:
-                if following.characteristics.get("can_catch_enemy_when_projected") is True:
-                    details.append("enemy is projected away; the next move is a catcher")
+                if _is_grab(following):
+                    details.append("enemy is projected away; the next move is a grabbing move")
+                elif following.characteristics.get("stun_strength") == MAX_STUN_STRENGTH:
+                    details.append("enemy is projected away; the next move is a max-stun projectile")
                 else:
-                    details.append("enemy knockback may affect the next move's range")
+                    details.append("enemy is projected away; the next move is a projectile that ends the combo")
             if following.characteristics.get("requires_aim") is True:
                 details.append("next move requires aiming")
             transition_notes.append(" · ".join(details))
