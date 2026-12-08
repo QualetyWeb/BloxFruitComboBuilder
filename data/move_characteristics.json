@@ -87,7 +87,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -101,8 +101,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Missile Fist",
@@ -525,7 +525,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -539,8 +539,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Air Slasher",
@@ -812,7 +812,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -826,8 +826,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Knock",
@@ -865,7 +865,7 @@
               "bool": true,
               "is_phase_enemy": true
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -880,7 +880,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User notes: does not break Ken and self-projects through the enemy.",
+            "notes": "User notes: does not break Ken and self-projects through the enemy. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Spring Snipe",
@@ -1240,7 +1240,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -1254,8 +1254,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Land Mines",
@@ -1726,7 +1726,7 @@
               "bool": true,
               "is_phase_enemy": false
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -1741,7 +1741,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User notes: does not break Ken; self-projects without phasing through the enemy.",
+            "notes": "User notes: does not break Ken; self-projects without phasing through the enemy. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Spiky Ball",
@@ -1991,7 +1991,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -2005,8 +2005,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (V2)",
               "name": "Prominence Burst",
@@ -2781,7 +2781,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -2795,8 +2795,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Aug 2026 Summer PvP patch: Awakened V cast time -50% and vortex pull +100%.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Aug 2026 Summer PvP patch: Awakened V cast time -50% and vortex pull +100%. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (V2)",
               "name": "Deep Sand",
@@ -2904,7 +2904,7 @@
             "is_extender": true,
             "is_ender": true,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -2929,8 +2929,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Aug 2026 Summer PvP patch: Awakened Z no longer self-stuns.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Aug 2026 Summer PvP patch: Awakened Z no longer self-stuns. User review 2026-12-08: grabbing move, can follow a move that projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (V2)",
               "name": "Dimensional Slash",
@@ -3101,7 +3101,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -3115,8 +3115,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Aug 2026 Summer PvP patch: Cast time -25% and end-lag -25%.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Aug 2026 Summer PvP patch: Cast time -25% and end-lag -25%. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (V2)",
               "name": "World of Darkness",
@@ -3173,7 +3173,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -3187,8 +3187,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Aug 2026 Summer PvP patch: End-lag -20%.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Aug 2026 Summer PvP patch: End-lag -20%. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Wind Burst",
@@ -3330,7 +3330,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -3344,8 +3344,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Aug 2026 Summer PvP patch: Stun +30% (absolute value unknown, so stun tier left unset).",
+            "data_status": "user_confirmed_partial",
+            "notes": "Aug 2026 Summer PvP patch: Stun +30% (absolute value unknown, so stun tier left unset). User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Soaring Talon",
@@ -3873,7 +3873,7 @@
             "is_extender": true,
             "is_ender": true,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -3884,7 +3884,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -3898,8 +3898,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: does not project the enemy away. User review 2026-12-08: grabbing move, can follow a move that projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (V2)",
               "name": "Lightspeed Destroyer",
@@ -4022,7 +4022,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -4036,8 +4036,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Cannon",
@@ -4077,7 +4077,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -4091,8 +4091,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Instinct note: Only the untransformed X move is included; transformed move variants are excluded.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Instinct note: Only the untransformed X move is included; transformed move variants are excluded. User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Smash",
@@ -4355,7 +4355,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -4369,8 +4369,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Spectral Release",
@@ -4459,7 +4459,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -4473,8 +4473,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Cries of the Underworld",
@@ -4698,7 +4698,7 @@
               "bool": true,
               "is_phase_enemy": false
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": true,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -4713,7 +4713,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User notes: does not break Ken; self-projects without phasing and drags the enemy closer.",
+            "notes": "User notes: does not break Ken; self-projects without phasing and drags the enemy closer. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (V2)",
               "name": "Volcanic Assault",
@@ -4763,7 +4763,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -4777,8 +4777,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (V2)",
               "name": "Great Magma Hound",
@@ -4900,7 +4900,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -4914,8 +4914,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Aug 2026 Summer PvP patch: Awakened Z end-lag -70%.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Aug 2026 Summer PvP patch: Awakened Z end-lag -70%. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (V2)",
               "name": "Fatal Demolisher",
@@ -5034,7 +5034,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -5048,8 +5048,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Aug 2026 Summer PvP patch: Awakened C wind-up -30% and end-lag -30%.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Aug 2026 Summer PvP patch: Awakened C wind-up -30% and end-lag -30%. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (V2)",
               "name": "Spatial Shockwave",
@@ -5301,7 +5301,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -5315,8 +5315,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (V2)",
               "name": "Light of Annihilation",
@@ -5370,7 +5370,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -5384,8 +5384,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (V2)",
               "name": "Twilight of the Gods",
@@ -5443,7 +5443,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -5457,8 +5457,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Heart Shot",
@@ -5615,7 +5615,7 @@
             "is_extender": true,
             "is_ender": null,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -5640,8 +5640,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: grabbing move, can follow a move that projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Irresistible Attraction",
@@ -5857,7 +5857,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -5871,8 +5871,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Sleight of Hand",
@@ -5956,7 +5956,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -5971,7 +5971,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User rule: Creation V may be used only as a combo ender; never as a starter or extender. Wiki chart reports that V breaks Instinct on the slam.",
+            "notes": "User rule: Creation V may be used only as a combo ender; never as a starter or extender. Wiki chart reports that V breaks Instinct on the slam. User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Magic City",
@@ -6395,7 +6395,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -6409,8 +6409,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Fortissimo",
@@ -6454,7 +6454,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -6468,8 +6468,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Symphonic Radiance",
@@ -6792,7 +6792,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -6806,8 +6806,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Untransformed",
               "name": "Blue Flames",
@@ -6854,7 +6854,7 @@
             "is_extender": true,
             "is_ender": true,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -6879,8 +6879,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: grabbing move, can follow a move that projects the enemy away.",
             "wiki_reference": {
               "variant": "Untransformed",
               "name": "Flame Exodus",
@@ -6998,7 +6998,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -7012,8 +7012,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Instinct note: First grab/push ticks break; later barrage/slam can be dodged.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Instinct note: First grab/push ticks break; later barrage/slam can be dodged. User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Portal Dash",
@@ -7634,7 +7634,7 @@
               "bool": true,
               "is_phase_enemy": false
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -7649,7 +7649,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User notes: does not break Ken; self-projects without phasing and catches an enemy after projection.",
+            "notes": "User notes: does not break Ken; self-projects without phasing and catches an enemy after projection. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Rage Release",
@@ -7687,7 +7687,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -7701,8 +7701,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Agony Nuke",
@@ -7923,7 +7923,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -7937,8 +7937,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Wiki classifies White Out as nonbreaking; incidental Instinct dodge drain is disregarded for combo rules. It hard-stuns caught targets.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Wiki classifies White Out as nonbreaking; incidental Instinct dodge drain is disregarded for combo rules. It hard-stuns caught targets. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "White Out",
@@ -8047,7 +8047,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -8061,8 +8061,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Wiki describes an initial pull and a damaging dome but says the dome itself lacks a stun. Exact stun classification is not established.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Wiki describes an initial pull and a damaging dome but says the dome itself lacks a stun. Exact stun classification is not established. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Blizzard Domain",
@@ -8124,7 +8124,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -8138,8 +8138,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Singularity",
@@ -8400,7 +8400,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -8414,8 +8414,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Ancient Cutter",
@@ -8540,7 +8540,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -8554,8 +8554,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Colossal Crusher",
@@ -8814,7 +8814,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -8828,8 +8828,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Predatory Screech",
@@ -9078,7 +9078,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -9092,8 +9092,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (V2)",
               "name": "Missile Jab",
@@ -9543,7 +9543,7 @@
             "is_extender": true,
             "is_ender": true,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -9569,7 +9569,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User notes: breaks Ken; self-projects without phasing and projects the enemy. User rule: this Ken-breaking move may start a combo.",
+            "notes": "User notes: breaks Ken; self-projects without phasing and projects the enemy. User rule: this Ken-breaking move may start a combo. User review 2026-12-08: grabbing move, can follow a move that projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Nightmare Leech",
@@ -10084,7 +10084,7 @@
               "bool": true,
               "is_phase_enemy": false
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -10099,7 +10099,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "Base Mode move; the final slash breaks Instinct. User notes: breaks Ken; self-projects without phasing, catches an enemy after projection, and can only finish a combo. Aug 2026 Summer PvP patch: Outside Domain: end-lag +0.25s on hit.",
+            "notes": "Base Mode move; the final slash breaks Instinct. User notes: breaks Ken; self-projects without phasing, catches an enemy after projection, and can only finish a combo. Aug 2026 Summer PvP patch: Outside Domain: end-lag +0.25s on hit. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (Base Mode)",
               "name": "Transmutation",
@@ -10192,7 +10192,7 @@
             "is_extender": true,
             "is_ender": true,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -10217,8 +10217,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Base Mode move; spinning blade breaks Instinct. Aug 2026 Summer PvP patch: Outside Domain: cooldown +4s.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Base Mode move; spinning blade breaks Instinct. Aug 2026 Summer PvP patch: Outside Domain: cooldown +4s. User review 2026-12-08: grabbing move, can follow a move that projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (Base Mode)",
               "name": "Gamma Blade",
@@ -10314,7 +10314,7 @@
             "is_extender": true,
             "is_ender": true,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -10325,7 +10325,7 @@
               "bool": true,
               "is_phase_enemy": false
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -10340,7 +10340,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "Instinct note: Breaks on the initial direct grab; later slash can be dodged. User notes: breaks Ken and self-projects without phasing through the enemy. User rule: this Ken-breaking move may start a combo.",
+            "notes": "Instinct note: Breaks on the initial direct grab; later slash can be dodged. User notes: breaks Ken and self-projects without phasing through the enemy. User rule: this Ken-breaking move may start a combo. User review 2026-12-08: projects the enemy away. User review 2026-12-08: grabbing move, can follow a move that projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Suffocating Fumes",
@@ -10453,7 +10453,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -10467,8 +10467,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Instinct note: Breaks on the initial direct grab; later burst can be dodged.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Instinct note: Breaks on the initial direct grab; later burst can be dodged. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Bursting Vapor",
@@ -11301,7 +11301,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -11315,8 +11315,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Arctic Clap",
@@ -11374,7 +11374,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -11388,8 +11388,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": null,
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Frostbite Boulder",
@@ -11675,7 +11675,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -11689,8 +11689,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Instinct note: Untransformed form only; direct cast or indirect hit condition applies. Aug 2026 Summer PvP patch: Z tap no longer breaks Instinct and is now Instinct-trickable, so it can no longer open a combo.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Instinct note: Untransformed form only; direct cast or indirect hit condition applies. Aug 2026 Summer PvP patch: Z tap no longer breaks Instinct and is now Instinct-trickable, so it can no longer open a combo. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Accursed Enchantment",
@@ -11748,7 +11748,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -11762,8 +11762,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Aug 2026 Summer PvP patch: X now channels on hit and blocks any follow-up cast until the animation ends (User-confirmed: X still extends combos.).",
+            "data_status": "user_confirmed_partial",
+            "notes": "Aug 2026 Summer PvP patch: X now channels on hit and blocks any follow-up cast until the animation ends (User-confirmed: X still extends combos.). User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Tails of Burning Agony",
@@ -12031,7 +12031,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -12045,8 +12045,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Instinct note: Explosion breaks; direct beam may be dodged.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Instinct note: Explosion breaks; direct beam may be dodged. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (Normal)",
               "name": "Heatwave Cannon",
@@ -12287,7 +12287,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -12301,8 +12301,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Instinct note: Requires a close/direct hit.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Instinct note: Requires a close/direct hit. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "Moveset (Normal)",
               "name": "Scorching Downfall",
@@ -12435,7 +12435,7 @@
             "is_extender": true,
             "is_ender": null,
             "stun_strength": 3,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": false,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -12461,7 +12461,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User measurement: does not break Ken; strong extender; approximately 2.0 seconds of stun.",
+            "notes": "User measurement: does not break Ken; strong extender; approximately 2.0 seconds of stun. User review 2026-12-08: not a grabbing move.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Scrap Arsenal",
@@ -12519,7 +12519,7 @@
               "bool": true,
               "is_phase_enemy": false
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": false,
             "can_hit_airborne": null,
@@ -12534,7 +12534,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User measurement: projects the player forward; breaks Ken on impact; no stun; does not phase through. User says a damaging move is not classified as movement. User notes: breaks Ken on impact; self-projects without phasing and catches an enemy after projection. User rule: this Ken-breaking move may start a combo.",
+            "notes": "User measurement: projects the player forward; breaks Ken on impact; no stun; does not phase through. User says a damaging move is not classified as movement. User notes: breaks Ken on impact; self-projects without phasing and catches an enemy after projection. User rule: this Ken-breaking move may start a combo. User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Polarity Drive",
@@ -12588,7 +12588,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": false,
             "can_hit_airborne": null,
@@ -12603,7 +12603,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User measurement: wide-range projectile; breaks Ken; approximately 2.0 seconds of stun.",
+            "notes": "User measurement: wide-range projectile; breaks Ken; approximately 2.0 seconds of stun. User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Magnetic Overcharge",
@@ -12650,7 +12650,7 @@
             "is_extender": false,
             "is_ender": true,
             "stun_strength": 1,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": false,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -12676,7 +12676,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User correction: Magnet C can only be used as the final combo move.",
+            "notes": "User correction: Magnet C can only be used as the final combo move. User review 2026-12-08: not a grabbing move.",
             "wiki_reference": {
               "variant": "Moveset",
               "name": "Polarizing Drop",
@@ -12999,7 +12999,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -13013,8 +13013,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Heat Slash",
@@ -13063,7 +13063,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -13077,8 +13077,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Lightning Wave",
@@ -13473,7 +13473,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -13487,8 +13487,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Air Slash",
@@ -13883,7 +13883,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -13897,8 +13897,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Instinct note: Only the explosion at the beam’s maximum range breaks.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Instinct note: Only the explosion at the beam’s maximum range breaks. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Sea Dragon Fury",
@@ -13945,7 +13945,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -13959,8 +13959,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Water Dragon Shower",
@@ -14018,7 +14018,7 @@
               "bool": true,
               "is_phase_enemy": true
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -14033,7 +14033,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User notes: does not break Ken and self-projects through the enemy. Aug 2026 Summer PvP patch: Instinct drain on the initial hits reduced by 50% (matches non-breaking flag).",
+            "notes": "User notes: does not break Ken and self-projects through the enemy. Aug 2026 Summer PvP patch: Instinct drain on the initial hits reduced by 50% (matches non-breaking flag). User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Draconic Blitz",
@@ -14159,7 +14159,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -14173,8 +14173,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Wiki describes a decent stun.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Wiki describes a decent stun. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Whirlwind",
@@ -14217,7 +14217,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -14231,8 +14231,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Tornado",
@@ -14589,7 +14589,7 @@
             "is_extender": true,
             "is_ender": true,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -14614,8 +14614,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: grabbing move, can follow a move that projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Infernal Firestorm",
@@ -14661,7 +14661,7 @@
             "is_extender": true,
             "is_ender": false,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": false,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -14672,7 +14672,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": true,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -14686,8 +14686,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: not a grabbing move. User review 2026-12-08: good starter and usable inside combos; breaks Ken; projects the enemy toward the player.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Dimensional Grasp",
@@ -14735,7 +14735,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -14750,7 +14750,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User-confirmed example of a catching move that can follow Godhuman C. User-confirmed example of a move that catches an enemy after projection.",
+            "notes": "User-confirmed example of a catching move that can follow Godhuman C. User-confirmed example of a move that catches an enemy after projection. User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Lunar Blitz",
@@ -14804,7 +14804,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -14818,8 +14818,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Death Cyclone",
@@ -14855,7 +14855,7 @@
             "is_extender": true,
             "is_ender": true,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": false,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -14866,7 +14866,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -14880,8 +14880,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away. User review 2026-12-08: not a grabbing move.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Soul Execution",
@@ -14937,7 +14937,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -14951,8 +14951,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Mace Smash",
@@ -15121,7 +15121,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -15135,8 +15135,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Air Slash",
@@ -15252,7 +15252,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -15266,8 +15266,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Injection Shot",
@@ -15322,7 +15322,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -15336,8 +15336,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Annihilate",
@@ -15448,7 +15448,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -15462,8 +15462,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Portal Opening",
@@ -15511,7 +15511,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -15525,8 +15525,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Crescent Dash",
@@ -15571,7 +15571,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -15585,8 +15585,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Continuous Slashing",
@@ -15625,7 +15625,7 @@
             "is_extender": true,
             "is_ender": true,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -15636,7 +15636,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -15650,8 +15650,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away. User review 2026-12-08: grabbing move, can follow a move that projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Dragon Gust",
@@ -15764,7 +15764,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -15778,8 +15778,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Dragon Blast",
@@ -16410,7 +16410,7 @@
             "is_extender": true,
             "is_ender": null,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -16435,8 +16435,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: grabbing move, can follow a move that projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Swords Dance",
@@ -16486,7 +16486,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -16500,8 +16500,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "True Air Slash",
@@ -16690,7 +16690,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -16704,8 +16704,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Consecutive Slashes",
@@ -16752,7 +16752,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -16766,8 +16766,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Execution",
@@ -16882,7 +16882,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -16896,8 +16896,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Focus Shot",
@@ -17202,7 +17202,7 @@
             "is_extender": true,
             "is_ender": null,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -17227,8 +17227,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: grabbing move, can follow a move that projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Trident Throw",
@@ -17269,7 +17269,7 @@
             "is_extender": true,
             "is_ender": true,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -17280,7 +17280,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -17294,8 +17294,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away. User review 2026-12-08: grabbing move, can follow a move that projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Water Pulse",
@@ -17614,7 +17614,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -17628,8 +17628,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Instinct note: First hit and final larger hit can break Instinct; tap version included. Wiki describes a long stun if the move is not dodged; duration is not specified.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Instinct note: First hit and final larger hit can break Instinct; tap version included. Wiki describes a long stun if the move is not dodged; duration is not specified. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Heavenly Lunges",
@@ -17676,7 +17676,7 @@
               "bool": true,
               "is_phase_enemy": false
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -17691,7 +17691,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "Wiki move name: Celestial Ravager. User notes: breaks Ken and self-projects without phasing through the enemy. User rule: this Ken-breaking move may start a combo.",
+            "notes": "Wiki move name: Celestial Ravager. User notes: breaks Ken and self-projects without phasing through the enemy. User rule: this Ken-breaking move may start a combo. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Celestial Ravager",
@@ -17794,7 +17794,7 @@
             "is_extender": true,
             "is_ender": true,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": false,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -17819,8 +17819,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: works as a grabbing move.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Prehistoric Punt",
@@ -17876,7 +17876,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -17890,8 +17890,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Multi-Target Slash",
@@ -18067,7 +18067,7 @@
               "bool": true,
               "is_phase_enemy": false
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -18082,7 +18082,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User notes: does not break Ken; self-projects without phasing through the enemy. Aug 2026 Summer PvP patch: X no longer breaks Instinct (matches current flag).",
+            "notes": "User notes: does not break Ken; self-projects without phasing through the enemy. Aug 2026 Summer PvP patch: X no longer breaks Instinct (matches current flag). User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Infernal Hurricane",
@@ -18265,7 +18265,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -18279,8 +18279,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Heat Wave",
@@ -18535,7 +18535,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -18549,8 +18549,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Chain Detonation",
@@ -18666,7 +18666,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -18680,8 +18680,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Splitting Beam",
@@ -18856,7 +18856,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -18870,8 +18870,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Infernal Comet",
@@ -19114,7 +19114,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -19128,8 +19128,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": 0.2,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Aug 2026 Summer PvP patch: End-lag cut from 0.4s to 0.2s (recovery_time_seconds).",
+            "data_status": "user_confirmed_partial",
+            "notes": "Aug 2026 Summer PvP patch: End-lag cut from 0.4s to 0.2s (recovery_time_seconds). User review 2026-12-08: does not project the enemy away. User review 2026-12-08: maximum stun.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Dragon Tempest",
@@ -19245,7 +19245,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -19259,8 +19259,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Magmatic Pressure",
@@ -19502,7 +19502,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -19516,8 +19516,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Cluster Bomb",
@@ -19556,7 +19556,7 @@
             "is_starter": false,
             "is_extender": true,
             "is_ender": true,
-            "stun_strength": null,
+            "stun_strength": 3,
             "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
@@ -19568,7 +19568,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -19582,8 +19582,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: does not project the enemy away. User review 2026-12-08: maximum stun.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Soul Shaker",
@@ -19767,7 +19767,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -19781,8 +19781,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Proximity Bomb",
@@ -19833,7 +19833,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -19847,8 +19847,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Venomous Spit",
@@ -19963,7 +19963,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": false,
             "can_hit_airborne": null,
@@ -19977,8 +19977,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Wiki says Quick Tackle slightly stuns opponents and extends combos; it is a forward tackle.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Wiki says Quick Tackle slightly stuns opponents and extends combos; it is a forward tackle. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Quick Tackle",
@@ -20021,7 +20021,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -20035,8 +20035,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Instinct note: Requires close range. Wiki move name: Ground Smash.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Instinct note: Requires close range. Wiki move name: Ground Smash. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Ground Smash",
@@ -20494,7 +20494,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -20508,8 +20508,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Wiki item page says the direct hit breaks Instinct.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Wiki item page says the direct hit breaks Instinct. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Steam-Charged Fist",
@@ -20733,7 +20733,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -20747,8 +20747,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Instinct note: Requires close range. Wiki breaker chart says X breaks Instinct at close range.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Instinct note: Requires close range. Wiki breaker chart says X breaks Instinct at close range. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Dragon Flames",
@@ -21042,7 +21042,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -21056,8 +21056,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Rocket Kick",
@@ -21105,7 +21105,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -21119,8 +21119,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Wind Bullet",
@@ -21356,7 +21356,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -21370,8 +21370,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "Instinct note: The final hit must land close to the enemy.",
+            "data_status": "user_confirmed_partial",
+            "notes": "Instinct note: The final hit must land close to the enemy. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Lightning Thrust",
@@ -21405,7 +21405,7 @@
             "is_extender": true,
             "is_ender": true,
             "stun_strength": 2,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": false,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -21430,8 +21430,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: not a grabbing move.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Thunderclap and Flash",
@@ -21695,7 +21695,7 @@
             "is_extender": true,
             "is_ender": true,
             "stun_strength": null,
-            "can_catch_enemy_when_projected": null,
+            "can_catch_enemy_when_projected": true,
             "is_special": {
               "enabled": null,
               "behavior": null,
@@ -21706,7 +21706,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -21720,8 +21720,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away. User review 2026-12-08: grabbing move, can follow a move that projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Talon Lighter",
@@ -21776,7 +21776,7 @@
               "bool": null,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": true,
             "can_hit_airborne": null,
@@ -21790,8 +21790,8 @@
             "startup_time_seconds": null,
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
-            "data_status": "wiki_characterized_partial",
-            "notes": "",
+            "data_status": "user_confirmed_partial",
+            "notes": "User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Ember Annihilation",
@@ -21844,7 +21844,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": true,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -21859,7 +21859,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User-confirmed: Dragon Talon C can only be used as the final combo move.",
+            "notes": "User-confirmed: Dragon Talon C can only be used as the final combo move. User review 2026-12-08: projects the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Infernal Vortex",
@@ -21915,7 +21915,7 @@
               "bool": true,
               "is_phase_enemy": null
             },
-            "is_projecting_enemy_away": null,
+            "is_projecting_enemy_away": false,
             "is_projecting_enemy_closer": null,
             "is_projectile": null,
             "can_hit_airborne": null,
@@ -21930,7 +21930,7 @@
             "recovery_time_seconds": null,
             "followup_window_seconds": null,
             "data_status": "user_confirmed_partial",
-            "notes": "User-confirmed: Godhuman Z does not break Ken and cannot start a combo. Other Godhuman move notes: X requires a direct hit; tap C's Ken break is conditional on hitbox contact.",
+            "notes": "User-confirmed: Godhuman Z does not break Ken and cannot start a combo. Other Godhuman move notes: X requires a direct hit; tap C's Ken break is conditional on hitbox contact. User review 2026-12-08: does not project the enemy away.",
             "wiki_reference": {
               "variant": "single moveset",
               "name": "Soaring Beast",
